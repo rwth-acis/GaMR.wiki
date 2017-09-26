@@ -5,8 +5,8 @@ This wiki contains instructions, descriptions and documentation for the componen
 # Table of Contents
 
 ## Instructions
--[Project Setup](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup)
--[InstallationGuide](https://github.com/rwth-acis/GaMR/wiki/Installation-Guide)
+- [Project Setup](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup)
+- [InstallationGuide](https://github.com/rwth-acis/GaMR/wiki/Installation-Guide)
 
 
 ## Documentation
