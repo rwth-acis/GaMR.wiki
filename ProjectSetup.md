@@ -35,7 +35,7 @@ Hit `Build` in order to build the project. Select the folder `App` as the target
 
 # Backend
 
-The backend needs dependencies which are administered by Maven. Those dependencies are:
+The backend requires dependencies which are administered by Maven. Those dependencies are:
 - Jetty to provide the server
 - Jersey to provide the RESTful services
 - Jackson FasterXML for JSON serialization
