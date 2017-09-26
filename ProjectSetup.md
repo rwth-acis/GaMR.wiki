@@ -19,18 +19,21 @@ The frontend-Unity-project needs two more libraries which are not included in th
 
 In Unity go to `File > Build Settings`. Make sure that "`Scenes/Login`" and "`Scenes/Scene` are added to the build. The platform needs to be set to `Windows Store`.  The following settings should be present:
 
-> SDK: Univseral 10
-> Target device: HoloLens
-> UWP Build Type: D3D
-> UWP SDK: Latest installed
-> Build and Run on: Local machine
-> Copy references: [ ]
-> Unity C# Projects: [X]
-> Development Build: [ ]
+Setting | Value
+--- | ---
+SDK | Universal 10
+Target device | HoloLens
+UWP Build Type | D3D
+UWP SDK | Latest installed
+Build and Run on | Local machine
+Copy references | [ ]
+Unity C# Projects | [X]
+Development Build | [ ]
+
 
 Hit `Build` in order to build the project. Select the folder `App` as the target. Once the process has finished, open the "App"-folder and open the generated Visual Studio solution `GaMR.sln`. In Visual Studio, find the run button at the top with the green "play" icon. Use the dropdown-menu on this button and set it to `Remote Machine` (or `HoloLens Emulator` if you are using the emulator). If done for the first time, a dialog opens up where the address of the HoloLens can be entered. Also make sure that the Visual Studio solution is set to `Release` and `x86` in the dropdown menus on the left of the run-button. After that, the run button can be pressed in order to start building the app and deploying to the HoloLens.
 
-#Backend
+# Backend
 
 The backend needs dependencies which are administered by Maven. Those dependencies are:
 - Jetty to provide the server
