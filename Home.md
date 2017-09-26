@@ -1,8 +1,15 @@
 Welcome to the GaMR wiki!
 
-This wiki contains descriptions and documentation of the components which are part of the GaMR framework.
+This wiki contains instructions, descriptions and documentation for the components of the GaMR framework.
 
 # Table of Contents
+
+## Instructions
+-[Project Setup](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup)
+-[InstallationGuide](https://github.com/rwth-acis/GaMR/wiki/Installation-Guide)
+
+
+## Documentation
 
 - [Keyboard](https://github.com/rwth-acis/GaMR/wiki/Keyboard)
 - [MessageBox](https://github.com/rwth-acis/GaMR/wiki/MessageBox)
