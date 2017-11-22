@@ -1,4 +1,4 @@
-Welcome to the GaMR wiki!
+﻿Welcome to the GaMR wiki!
 
 This wiki contains instructions, descriptions and documentation for the components of the GaMR framework.
 
@@ -6,7 +6,7 @@ This wiki contains instructions, descriptions and documentation for the componen
 
 ## Instructions
 - [Project Setup](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup)
-- [InstallationGuide](https://github.com/rwth-acis/GaMR/wiki/Installation-Guide)
+- [Installation Guide](https://github.com/rwth-acis/GaMR/wiki/Installation-Guide)
 
 
 ## Documentation

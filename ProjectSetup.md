@@ -3,23 +3,14 @@
 
 # Frontend
 
-The frontend-Unity-project needs two more libraries which are not included in the Github repository. They have to be included prior to development.
+The frontend-Unity-project requires the MixedRealityToolkit-library and the 3D program Blender. They have to be included/installed prior to development.
 
 1. Download the [MixedRealityToolkit-Unity](https://github.com/Microsoft/MixedRealityToolkit-Unity).
 - Open the downloaded folder and navigate to the `Assets` folder.
-- Copy the folder `MixedRealityToolkit` inside of this `Assets` folder into GaMR's `Assets` folder.
+- Copy the folder `HoloToolkit` inside of this `Assets` folder into GaMR's `Assets` folder.
 
-3. It is necessary to install [Blender](https://www.blender.org/) in order to import the *.blend* 3D-files into Unity.
+2. It is also necessary to install [Blender](https://www.blender.org/) in order to import the *.blend* 3D-files into Unity.
 This tool can also be used to convert 3D models from formats like *.obj* or *.stl* to *.x3d*.
-
-
-2. Furthermore, the [Unity Test Tools](https://www.assetstore.unity3d.com/en/#!/content/13802) are required.
-- They can be downloaded inside of Unity as they are available in the Unity Asset Store:
-- Inside Unity go to `Window > Asset Store` or press `Ctrl + 9`. This should open the asset store.
-- Search for "Unity Test Tools" and select the project.
-- Click Import and select all components.
-
-> ***Please note that the Unity Test Tools are not available anymore. A solution to this will be uploaded shortly.***
 
 
 ## Compilation
