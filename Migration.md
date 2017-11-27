@@ -1,6 +1,6 @@
-﻿# Portation to other systems
+﻿# Migration to other Systems
 
-This page contains some important aspects for the portation of the framework to other systems:
+This page contains some important aspects for the migration of the framework to other systems:
 
 ## General
 
