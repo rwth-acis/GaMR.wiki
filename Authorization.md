@@ -68,4 +68,4 @@ This is achieved by calling the function `UnityEngine.WSA.Application.InvokeOnAp
 
 The implementation of the authorization initiation, administration of the access token and login validation can be found in the [`AuthorizationManager`](https://github.com/rwth-acis/GaMR/blob/master/Frontend/GaMR/Assets/Scripts/Login/AuthorizationManager.cs)
 
-For UWP, the redirection is handled in the [`App.cs`](https://github.com/rwth-acis/GaMR/blob/master/Frontend/GaMR/App/GaMR/App.cs) of the generated app. Its functionality is platform-dependent and is also described [here](https://github.com/rwth-acis/GaMR/wiki/Portation).
+For UWP, the redirection is handled in the [`App.cs`](https://github.com/rwth-acis/GaMR/blob/master/Frontend/GaMR/App/GaMR/App.cs) of the generated app. Its functionality is platform-dependent and is also described [here](https://github.com/rwth-acis/GaMR/wiki/Migration).
