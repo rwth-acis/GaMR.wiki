@@ -7,6 +7,7 @@ This wiki contains instructions, descriptions and documentation for the componen
 ## Instructions
 - [Project Setup](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup)
 - [Installation Guide](https://github.com/rwth-acis/GaMR/wiki/Installation-Guide)
+- [Authorization](https://github.com/rwth-acis/GaMR/wiki/Authorization): Explanations and step-by-step guide how to realize the OpenID Connect authorization using UWP apps
 - [Migration to other Systems](https://github.com/rwth-acis/GaMR/wiki/Migration)
 
 
