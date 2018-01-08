@@ -2,7 +2,9 @@
 
 ## Installation of the Frontend
 
-The frontend can be deployed to the HoloLens as the follow-up step of the app build process. The full workflow from compilation to deployment is described [here](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup#compilation).
+The frontend consists of a Universal Windows App which is installed on the HoloLens.
+
+The frontend can be deployed to the HoloLens as the follow-up step of the app build process. The full workflow from the compilation to the deployment is described [here](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup#compilation).
 
 Alternatively, the app can be packed as a .apppackage-file in Visual Studio. This file can then be installed via the Device Portal of the HoloLens. This approach bears the advantage that the installation can be performed from any PC as no Visual Studio installation is required once the app package has been generated.
 
