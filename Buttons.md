@@ -1,5 +1,7 @@
 ﻿# Buttons
 
+> Note that there is a template available which can be used to create new buttons and menus.
+
 The framework offers three types of buttons:
 
 ## Standard Button
