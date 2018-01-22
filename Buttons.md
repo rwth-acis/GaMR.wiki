@@ -1,6 +1,6 @@
 ﻿# Buttons
 
-> Note that there is a template available which can be used to create new buttons and menus.
+> Note that there is a [template](https://github.com/rwth-acis/GaMR/wiki/Button-Template) available which can be used to create buttons and menus based on the existing design.
 
 The framework offers three types of buttons:
 
