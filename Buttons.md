@@ -25,6 +25,12 @@ The caption button is an extension of the standard button. It has a second text 
 
 `FocusableButton` and all classes which inherit from this expect certain objects and naming conventions in order to manipulate the button in the correct way:
 
-- Make sure that the button component, e.g. `FocusableButton` is placed on the game object which encapulates all button components, i.e. on the main button object and not on any children.
+- Make sure that the button component, e.g. `FocusableButton` is placed on the game object which encapulates all button components, i.e. on the main button object and not on any children. If you are using the `Button Configuration` component, this will automatically take care of this.
 
 The following child game objects of the button are used to realize functionalities. `FocusableButton` or any of its inheritants try to find them by their name. The names of the game objects should match the names denoted here (including capitalization).
+
+* **Icon**: This game object should contain a *Sprite Renderer* component in order to show the button's icon.
+* **Caption**: The caption game object should possess a *Text Mesh* component. If the property `Caption` on the button script is changed, the text is displayed on this text mesh.
+* **Frame**: The frame can be any game object but it is recommended to use a 9-patch sprite. The frame should be a highlight frame around the button. This game object is automatically activated if the user focuses the button and it is deactivated otherwise.
+* **LED**: This component is only used by the `FocusableCheckButton`. If its property `ButtonChecked` is altered, the script changes the emissive value of the game object's material. Thus, the game object should possess an assigned material.
+* **Content**: Similarly to *Caption*, this game object requires a *Text Mesh* component. It is only used by the `FocusableContentButton` to display the string which is stored in the `Content` property.
