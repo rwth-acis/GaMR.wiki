@@ -13,6 +13,10 @@ This wiki contains instructions, descriptions and documentation for the componen
 
 ## Documentation
 
-- [Keyboard](https://github.com/rwth-acis/GaMR/wiki/Keyboard)
-- [MessageBox](https://github.com/rwth-acis/GaMR/wiki/MessageBox)
-- [LocalizationManager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager)
+- Managers
+	- [Localization Manager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager)
+- UI Components
+	- [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template)
+	- [Buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons)
+	- [Keyboard](https://github.com/rwth-acis/GaMR/wiki/Keyboard)
+	- [MessageBox](https://github.com/rwth-acis/GaMR/wiki/MessageBox)
