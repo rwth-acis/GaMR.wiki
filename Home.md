@@ -14,6 +14,7 @@ This wiki contains instructions, descriptions and documentation for the componen
 ## Documentation
 
 - Managers
+	- [Information Manager](https://github.com/rwth-acis/GaMR/wiki/InformationManager)
 	- [Localization Manager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager)
 - UI Components
 	- [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template)
