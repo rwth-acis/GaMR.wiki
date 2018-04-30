@@ -11,13 +11,20 @@ The `FocusableButton` button component realizes its behavior: If the user focuse
 
 > If the button is pressed, it moves backwards and stays pressed until the user releases the button. When placing the button, make sure that there is enough space behind the button so that it does not move behind another object or collider.
 
+![Standard Buttons](images/Buttons_StandardButton.png "Standard Buttons in Focused and Unfocused State")
+
 ## Check Button
 
 The check button is an extension of the standard button. Additonally, it has a "LED" which can display a on/off state which is changed by pressing the button. This functionality is implemented in the `FocusableCheckButton` class.
 
-##  Caption Button
 
-The caption button is an extension of the standard button. It has a second text label where an additional value can be displayed, e.g. a user setting. This functionality is implemented in the `FocusableCaptionButton` class.
+![Check Button](images/Buttons_CheckButton.png "Check Button")
+
+##  Content Button
+
+The content button is an extension of the standard button. It has a second text label where an additional value can be displayed, e.g. a user setting. This functionality is implemented in the `FocusableContentButton` class.
+
+![Content Button](images/Buttons_ContentButton.png "Content Button")
 
 ## Button Design Guidelines
 
