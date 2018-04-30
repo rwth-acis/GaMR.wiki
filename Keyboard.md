@@ -1,4 +1,4 @@
-# Keyboard
+﻿# Keyboard
 
 There are two 3D keyboards provided with this framework: A full text keyboard and a numeric keyboard. They are both saved as prefabs in the resource folder so that they can be loaded via code.
 Both keyboard types consist of a `Keyboard` script and several `Key` scripts. Furthermore there is a `BluetoothKeyboard` script which handles user input on a bluetooth keyboard and applies this input the the 3D keyboard.
@@ -7,6 +7,8 @@ The `Keyboard` script automatically finds all key objects which are children. It
 > If the user cancels the input, the string argument will be set to `null`. This must be checked in the callback method.
 
 The keyboard is defined as a `Window` and is thus considered by the `WindowManager`.
+
+![Keyboard](images/Keyboard.png "Keyboard")
 
 
 ## Keys
@@ -23,6 +25,10 @@ The keys can have several `KeyTypes`: `LETTER, ENTER, BACKSPACE, ACCEPT, CANCEL`
 
 
 > Note that if if the key type is set to `Letter`, the key gameobject is automatically renamed to "*Key < letter >*" and the assigned text- mesh caption is also set to the provided letter. This action is performed in the editor and at runtime.
+
+### Keys and Buttons
+
+The keys are [standard buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons) which are augmented by a key component. This component communicates with the keyboard and maps the key's functionality to the behavior of the button.
 
 ----
 
