@@ -11,8 +11,9 @@ Alternatively, the app can be packed as a .apppackage-file in Visual Studio. Thi
 **To generate the UWP app package follow these steps:**
 
 1. [Build](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup#compilation) the app and open the generated Visual Studio solution.
-2. In Visual Studio's Solution Explorer search for *"GaMR (Universal Windows"* and perform a right click on it.
+2. In Visual Studio's Solution Explorer search for *"GaMR (Universal Windows)"* and perform a right click on it.
 3. In the opened context menu, navigate  to the entry *Store>Create App Packages* and click on it.
+![AppPackage](images/Authorization/CreateAppPackage.png)
 4. The "Create App Packages" window opens. Select "*No*" at the question "*Do you want to build packages to upload to the Windows Store*" and proceed.
 5. Choose the output location and version number. Also make sure to *uncheck* *x86* and *ARM* target architectures as the HoloLens uses a *x64* system.
 6. Finally click *Create*.
