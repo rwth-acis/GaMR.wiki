@@ -9,8 +9,9 @@ The frontend-Unity-project requires the MixedRealityToolkit-library and the 3D p
 - Open the downloaded folder and navigate to the `Assets` folder.
 - Copy the folder `HoloToolkit` inside of this `Assets` folder into GaMR's `Assets` folder.
 
-2. It is also necessary to install [Blender](https://www.blender.org/) in order to import the *.blend* 3D-files into Unity.
+2. Optionally, [Blender](https://www.blender.org/) can also be installed to view or edit 3D models of the UI.
 This tool can also be used to convert 3D models from formats like *.obj* or *.stl* to *.x3d*.
+However, Blender is not required anymore to build the project.
 
 
 ## Compilation
