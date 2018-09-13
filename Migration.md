@@ -78,4 +78,30 @@ Users can press the touch pad on the controller and are presented with an arc.
 It starts at the controller and bends down according to gravity.
 The point where it hits the floor, is highlighted.
 Once the user releases the touch pad button again, he or she is teleported to this position.
+Developers can define allowed and disallowed layers.
+If the user points to a disallowed layer, the ray turns red and a red X will indicate that it is not possible to teleport to the chosen location.
 
+The basis of the arc teleport is the formula which calculates the trajectory of trown objects.
+The input to the formula is the time since throwing the object.
+The formula is sampled at discrete time steps which yields a series of 3D points in space.
+
+There are two different subprocedures which are happening while the arc is active:
+1. The arc is visualized and rendered.
+2. A bent raycast is performed along the arc to find the point where it hits a collider.
+
+Both procedures use the described strategy of sampling the throwing curve.
+For the visualization, the points are connected by small cuboids.
+They are positioned in the middle between two neighboring points and rotated so that their forward axis matches the vector spanned between the two vectors.
+After this, they are scaled along their local forward axis to match the distance between the two points.
+This is done for all points.
+Additionally, an animation was implemented where the segments of the arc slide along the throwing curve.
+This was realized by introducing an increasing time offset when sampling the curve.
+
+The bent raycast was also realized by sampling the throwing curve.
+Straight raycasts are performed between the two neighboring points.
+The procedure starts at the point which is closest to the controller and works its way down the arc.
+This way, it is ensured that a found collision is actually the first collision.
+
+Raycasting is an expensive operation with regard to performance.
+Thus, the step size for sampling the curve can be set independently.
+It is set to be larger for raycasting.
