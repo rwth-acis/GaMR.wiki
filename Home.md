@@ -15,7 +15,7 @@ This wiki contains instructions, descriptions and documentation for the componen
 
 - Project Organization
     - [Platform Organization](https://github.com/rwth-acis/GaMR/wiki/PlatformOrganization)
-      - [Scene Organization](https://github.com/rwth-acis/GaMR/wiki/SceneOrganization)
+    - [Scene Organization](https://github.com/rwth-acis/GaMR/wiki/SceneOrganization)
 - Managers
 	- [Information Manager](https://github.com/rwth-acis/GaMR/wiki/InformationManager)
 	- [Localization Manager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager)
