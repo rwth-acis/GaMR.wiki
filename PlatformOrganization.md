@@ -18,3 +18,7 @@ The different platforms are organized in separate branches:
 | htc\_vive | development of a VR version      | HTC Vive  |
 | desktop\_support | development of a desktop version which can be operated using a mouse | Windows |
 | ar\_core  | mobile version using ARCore      | Android/iOS |
+
+**Important**
+Platform specific branches like htc\_vive or desktop\_support contain adaptions of the main program.
+Merging operations should only be performed from the develop branch onto the platform specific branch but not into the other direction.

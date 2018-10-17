@@ -13,6 +13,8 @@ This wiki contains instructions, descriptions and documentation for the componen
 
 ## Documentation
 
+- Project Organization
+    - [Platform Organization](https://github.com/rwth-acis/GaMR/wiki/PlatformOrganization)
 - Managers
 	- [Information Manager](https://github.com/rwth-acis/GaMR/wiki/InformationManager)
 	- [Localization Manager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager)
