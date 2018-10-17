@@ -7,7 +7,11 @@ New features and changes will be implemented for this version first and after th
 
 ## Git Organization
 
-The different platforms are organized in separate branches:
+The different platforms are organized in separate branches.
+Features which should be available on all platforms are implemented on the develop branch.
+Once enough testing has been done, the changes are merged into the master branch.
+A merge into the platform-specific branch updates the version for one platform.
+All changes and features which are special to one platform alone like the input system, are implemented on the corresponding branch.
 
 ![Platform Branches](images/Organization/BranchOrganization.png)
 
@@ -19,6 +23,8 @@ The different platforms are organized in separate branches:
 | desktop\_support | development of a desktop version which can be operated using a mouse | Windows |
 | ar\_core  | mobile version using ARCore      | Android/iOS |
 
-**Important**
+> **Important**
 Platform specific branches like htc\_vive or desktop\_support contain adaptions of the main program.
 Merging operations should only be performed from the develop branch onto the platform specific branch but not into the other direction.
+
+In the code it is possible to distinguish between different platforms using defines but the approach using git branches was chosen because there are also changes to the scenes on each platform.

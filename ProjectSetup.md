@@ -3,7 +3,17 @@
 
 # Frontend
 
-The frontend-Unity-project requires the MixedRealityToolkit-library and the 3D program Blender. They have to be included/installed prior to development.
+Download and install Unity.
+Because of the dependencies for each platform, fixed Unity versions need to be used which can be downloaded from the [Download Archive](https://unity3d.com/de/get-unity/download/archive).
+
+| Platform | Branches | Unity Version | Supporting Package |
+| --- | --- | --- |
+| HoloLens, Desktop | master, develop, desktop\_support | 2017.2.1p2 | MixedRealityToolkit |
+| HTC Vive | htc\_vive | 2017.2.1p2 | SteamVR |
+| Mobile | ar\_core | 2017.4.1f1 | ARCore |
+
+The frontend-Unity-project requires the MixedRealityToolkit-library.
+It has to be included prior to development.
 
 1. Download the [MixedRealityToolkit-Unity](https://github.com/Microsoft/MixedRealityToolkit-Unity).
 - Open the downloaded folder and navigate to the `Assets` folder.
@@ -12,6 +22,10 @@ The frontend-Unity-project requires the MixedRealityToolkit-library and the 3D p
 2. Optionally, [Blender](https://www.blender.org/) can also be installed to view or edit 3D models of the UI.
 This tool can also be used to convert 3D models from formats like *.obj* or *.stl* to *.x3d*.
 However, Blender is not required anymore to build the project.
+
+3. If you plan to develop for any other platform, you also need to include its supporting package.
+Please refer to the table above for this.
+In the future, instructions how to install these additional packages will be made available.
 
 
 ## Compilation
