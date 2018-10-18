@@ -23,6 +23,7 @@ This wiki contains instructions, descriptions and documentation for the componen
 - UI Components
 	- [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template)
 	- [Buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons)
+    - [Menus](https://github.com/rwth-acis/GaMR/wiki/Menu)
 	- [Keyboard](https://github.com/rwth-acis/GaMR/wiki/Keyboard)
 	- [MessageBox](https://github.com/rwth-acis/GaMR/wiki/MessageBox)
 
