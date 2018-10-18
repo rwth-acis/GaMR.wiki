@@ -1,3 +1,3 @@
-﻿# Project Architecture
+﻿# System Architecture
 
-![Project Archictecture](images/Organization/SystemArchitecture.svg)
+![System Archictecture](images/Organization/SystemArchitecture.svg)
