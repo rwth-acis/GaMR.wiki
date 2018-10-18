@@ -7,7 +7,7 @@ Download and install Unity.
 Because of the dependencies for each platform, fixed Unity versions need to be used which can be downloaded from the [Download Archive](https://unity3d.com/de/get-unity/download/archive).
 
 | Platform | Branches | Unity Version | Supporting Package |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | HoloLens, Desktop | master, develop, desktop\_support | 2017.2.1p2 | MixedRealityToolkit |
 | HTC Vive | htc\_vive | 2017.2.1p2 | SteamVR |
 | Mobile | ar\_core | 2017.4.1f1 | ARCore |

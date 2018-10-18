@@ -13,7 +13,7 @@ Once enough testing has been done, the changes are merged into the master branch
 A merge into the platform-specific branch updates the version for one platform.
 All changes and features which are special to one platform alone like the input system, are implemented on the corresponding branch.
 
-![Platform Branches](images/Organization/BranchOrganization.png)
+![Platform Branches](images/Organization/BranchOrganization.svg)
 
 | Branch    | Function                         | Platform  |
 | ---       | ---                              | ---       |
