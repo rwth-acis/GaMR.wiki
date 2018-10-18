@@ -14,6 +14,7 @@ This wiki contains instructions, descriptions and documentation for the componen
 ## Documentation
 
 - Project Organization
+    - [System Architecture](https://github.com/rwth-acis/GaMR/wiki/SystemArchitecture)
     - [Platform Organization](https://github.com/rwth-acis/GaMR/wiki/PlatformOrganization)
     - [Scene Organization](https://github.com/rwth-acis/GaMR/wiki/SceneOrganization)
 - Managers
