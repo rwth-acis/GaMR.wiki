@@ -28,3 +28,7 @@ Platform specific branches like htc\_vive or desktop\_support contain adaptions 
 Merging operations should only be performed from the develop branch onto the platform specific branch but not into the other direction.
 
 In the code it is possible to distinguish between different platforms using defines but the approach using git branches was chosen because there are also changes to the scenes on each platform.
+
+## See also
+
+- [Migration to other Systems](https://github.com/rwth-acis/GaMR/wiki/Migration): Instructions about the changes which need to be performed in order to develop for a different platform

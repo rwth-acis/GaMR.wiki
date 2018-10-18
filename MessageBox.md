@@ -9,3 +9,8 @@ The message box has a `Window` component. Thus it is manipulated by the `WindowM
 ## Icons
 
 The icons are animated 3D objects. The message box prefab contains an icon hook. On instantiation, the icon is loaded based on the `MessageBoxType`.  Its animation is played once and is handeled by the corresponding AnimationController. The icon 3D files are saved as prefabs in the resource folders.
+
+## See also
+
+- [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template): Description of the button template which is the basis for buttons on the menus
+- [Buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons): Description of the different implemented buttons

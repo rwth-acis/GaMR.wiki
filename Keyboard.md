@@ -35,3 +35,9 @@ The keys are [standard buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons) 
 ## Bluetooth Support
 
 For bluetooth support, the `BluetoothKeyboard` is attached to the keyboard 3D object. At runtime, it creates a pseudo key of key type letter. If the user presses a button on the physical keyboard, this is registered by this script and the input is applied to the pseudo key as a letter. After that, the `OnPressed` method of the pseudo key is invoked in order to apply the input to the 3D keyboard.
+
+## See also
+
+- [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template): Description of the button template which is the basis for the implemented keys
+- [Buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons): Description of the different implemented buttons which are adapted to keys
+- [Localization Manager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager): Sets the keyboard's language

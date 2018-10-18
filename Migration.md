@@ -24,3 +24,6 @@ On the universal windows platform, the URL-scheme is defined as a protocol in th
 
 > The changes to the platform-specific application only need to be performed once after Unity generates the app for the first time. After this Unity will only update the created solution but the code is not regenerated. Thus, the changes for the custom redirect URL are preserved if the app is re-generated.
 
+## See also
+
+- [Platform Organization](https://github.com/rwth-acis/GaMR/wiki/PlatformOrganization): A guide how to develop for multiple platforms at once.

@@ -20,3 +20,9 @@ Finally, the language on the buttons is updated.
 
 ### Language Update
 
+
+## See Also
+
+- [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template): Description of the button template which is the basis for buttons on the menus
+- [Buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons): Description of the different implemented buttons
+- [Localization Manager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager): Sets the menu's language
