@@ -1,15 +1,22 @@
 ﻿# Keyboard
 
-There are two 3D keyboards provided with this framework: A full text keyboard and a numeric keyboard. They are both saved as prefabs in the resource folder so that they can be loaded via code.
-Both keyboard types consist of a `Keyboard` script and several `Key` scripts. Furthermore there is a `BluetoothKeyboard` script which handles user input on a bluetooth keyboard and applies this input the the 3D keyboard.
-The `Keyboard` script automatically finds all key objects which are children. It also provides static `Display(...)`  methods in order to quickly instantiate and initialize the keyboard from code. Define a callback-method and provide it to the display-method. The callback method should take one string as an argument. When the user inputs is finished, this string will contain the input result.
+There are two 3D keyboards provided with this framework:
+A full text keyboard and a numeric keyboard.
+They are both saved as prefabs in the resource folder so that they can be loaded via code.
+Both keyboard types consist of a `Keyboard` script and several `Key` scripts.
+Furthermore there is a `BluetoothKeyboard` script which handles user input on a bluetooth keyboard and applies this input the the 3D keyboard.
+
+The `Keyboard` script automatically finds all key objects which are children.
+It also provides static `Display(...)`  methods in order to quickly instantiate and initialize the keyboard from code.
+Define a callback-method and provide it to the display-method.
+The callback method should take one string as an argument.
+When the user inputs is finished, this string will contain the input result.
 
 > If the user cancels the input, the string argument will be set to `null`. This must be checked in the callback method.
 
 The keyboard is defined as a `Window` and is thus considered by the `WindowManager`.
 
 ![Keyboard](images/Keyboard.png "Keyboard")
-
 
 ## Keys
 

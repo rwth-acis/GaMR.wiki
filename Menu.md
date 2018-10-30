@@ -20,6 +20,13 @@ Finally, the language on the buttons is updated.
 
 ### Language Update
 
+The 3D menus all inherit from a base menu class which implements a language updater interface.
+Once the menu it created, it registers itself as an update receiver at the localization manager.
+Whenever the language in the information manager is changed, the localization manager notifies all receivers by calling their `OnUpdateLanguage` method.
+Each menu has an individual implementation of this method where the texts for all the menu-specific controls are translated and set.
+Thus, if the language is changed, all open menus immediately adapt and display the translations of the newly selected language.
+If a menu is closed, it de-registers itself as an update receiver at the localization manager.
+
 
 ## See Also
 
