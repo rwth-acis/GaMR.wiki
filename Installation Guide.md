@@ -13,7 +13,7 @@ Alternatively, the app can be packed as a .apppackage-file in Visual Studio. Thi
 1. [Build](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup#compilation) the app and open the generated Visual Studio solution.
 2. In Visual Studio's Solution Explorer search for *"GaMR (Universal Windows)"* and perform a right click on it.
 3. In the opened context menu, navigate  to the entry *Store>Create App Packages* and click on it.
-![AppPackage](images/Authorization/CreateAppPackage.png)
+![AppPackage](images/Installation/CreateAppPackage.png)
 4. The "Create App Packages" window opens. Select "*No*" at the question "*Do you want to build packages to upload to the Windows Store*" and proceed.
 5. Choose the output location and version number. Also make sure to *uncheck* *x86* and *ARM* target architectures as the HoloLens uses a *x64* system.
 6. Finally click *Create*.
@@ -33,6 +33,18 @@ The backend requires three components which need to be installed:
 1. The model backend
 2. The gamification framework
 3. The sharing server
+
+### Installing the model backend
+
+You will have to build the jar file from the ModelProvider project.
+Once you have done this, copy all the output files to the installation folder.
+The installation folder also needs to contain a config file.
+It contains the folder address where the backend data, i.e. the 3D models are saved.
+
+### Installing the Gamification Framework
+
+In order to install the gamification framework, please follow the instructions on its [GitHub page](https://github.com/rwth-acis/Gamification-Framework).
+We recommend installing it on a Linux machine.
 
 ### Installing and Running the Sharing Server
 

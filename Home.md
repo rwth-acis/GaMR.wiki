@@ -27,7 +27,9 @@ This wiki contains instructions, descriptions and documentation for the componen
 	- [Keyboard](https://github.com/rwth-acis/GaMR/wiki/Keyboard)
 	- [MessageBox](https://github.com/rwth-acis/GaMR/wiki/MessageBox)
 
-## Links
+## External Links
 
 - Check out GaMR's [Requirements Bazaar page](https://requirements-bazaar.org/projects/376).
 Here, you can contribute your own ideas and vote for the next features to be included in GaMR.
+- GitHub page of the [Gamification Framework](https://github.com/rwth-acis/Gamification-Framework).
+It is used to administer the gamification data which are produced by the frontend.
