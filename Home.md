@@ -4,7 +4,7 @@ This wiki contains instructions, descriptions and documentation for the componen
 
 # Table of Contents
 
-## Instructions
+## Setup Instructions
 - [Project Setup](https://github.com/rwth-acis/GaMR/wiki/ProjectSetup)
 - [Installation Guide for UWP apps created with Unity](https://github.com/rwth-acis/GaMR/wiki/Installation-Guide)
 - [Authorization](https://github.com/rwth-acis/GaMR/wiki/Authorization): Explanations and step-by-step guide how to realize the OpenID Connect authorization using UWP apps
@@ -26,6 +26,7 @@ This wiki contains instructions, descriptions and documentation for the componen
     - [Menus](https://github.com/rwth-acis/GaMR/wiki/Menu)
 	- [Keyboard](https://github.com/rwth-acis/GaMR/wiki/Keyboard)
 	- [MessageBox](https://github.com/rwth-acis/GaMR/wiki/MessageBox)
+	- [Bounding Box](https://github.com/rwth-acis/GaMR/wiki/BoundingBox)
 
 ## External Links
 
