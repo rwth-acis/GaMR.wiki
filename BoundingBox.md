@@ -52,7 +52,7 @@ The translation functionality should not be substituted with the One Hand Moveme
 
 ![Two Hand Scaling Demo](./images/UIComponents/ScalingGesture.gif)
 
-Further short clips of the Bounding Box's features can be found [here](./BoundingBoxClips.md).
+Further short clips of the Bounding Box's features can be found [here](https://github.com/rwth-acis/GaMR/wiki/BoundingBoxInteractions).
 
 ### Content
 
