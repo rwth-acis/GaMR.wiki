@@ -52,6 +52,8 @@ The translation functionality should not be substituted with the One Hand Moveme
 
 ![Two Hand Scaling Demo](./images/UIComponents/ScalingGesture.gif)
 
+Further short clips of the Bounding Box's features can be found [here](./BoundingBoxClips.md).
+
 ### Content
 
 The 3D models in the bounding box are integrated as children of the *Content* game object.
