@@ -67,4 +67,5 @@ It always stays at the bottom of the box so any menus which are attached to the 
 
 ## See also
 
+- [Bounding Box Interactions](https://github.com/rwth-acis/GaMR/wiki/BoundingBoxInteractions): User-manual page which displays the bounding box's interaction possibilities.
 - [Buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons): Description of the different implemented buttons on the menus

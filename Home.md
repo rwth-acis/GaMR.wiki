@@ -10,7 +10,6 @@ This wiki contains instructions, descriptions and documentation for the componen
 - [Authorization](https://github.com/rwth-acis/GaMR/wiki/Authorization): Explanations and step-by-step guide how to realize the OpenID Connect authorization using UWP apps
 - [Migration to other Systems](https://github.com/rwth-acis/GaMR/wiki/Migration)
 
-
 ## Documentation
 
 - Project Organization
@@ -22,12 +21,12 @@ This wiki contains instructions, descriptions and documentation for the componen
 	- [Localization Manager](https://github.com/rwth-acis/GaMR/wiki/LocalizationManager)
     - [Version Manager](https://github.com/rwth-acis/GaMR/wiki/VersionManager)
 - UI Components
-	- [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template)
+    - [Bounding Box](https://github.com/rwth-acis/GaMR/wiki/BoundingBox)	
+    - [Button Template](https://github.com/rwth-acis/GaMR/wiki/Button-Template)
 	- [Buttons](https://github.com/rwth-acis/GaMR/wiki/Buttons)
-    - [Menus](https://github.com/rwth-acis/GaMR/wiki/Menu)
 	- [Keyboard](https://github.com/rwth-acis/GaMR/wiki/Keyboard)
+    - [Menus](https://github.com/rwth-acis/GaMR/wiki/Menu)
 	- [MessageBox](https://github.com/rwth-acis/GaMR/wiki/MessageBox)
-	- [Bounding Box](https://github.com/rwth-acis/GaMR/wiki/BoundingBox)
 
 ## External Links
 

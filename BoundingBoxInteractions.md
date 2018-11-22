@@ -42,3 +42,7 @@ The bounding box provides a context menu.
 It can be opened by tapping on the three dots.
 In the menu, you can create a quiz (lecturers only), take a quiz (students only), toggle the visibility and functionality of the bounding box, toggle the edit mode for placing annotations, and remove the object from the workspace.
 To close the menu again without selecting an option, tap the red close-button on the right.
+
+## See also
+
+[Bounding Box](https://github.com/rwth-acis/GaMR/wiki/BoundingBox): More technical documentation of the bounding box's functionality
