@@ -50,7 +50,7 @@ HoloLens also supports a two-handed scaling gesture which has been added by the 
 Its functionality has been restricted to scaling and the option *Enable One Hand Movement* has been deactivated because it is already handled by the `DragHandle` and the `TransformationManager`.
 The translation functionality should not be substituted with the One Hand Movement from this component because the `TransformationManager` also handles some application specific synchronization triggers between connected HoloLenses.
 
-![Two Hand Scaling Demo](./images/UIComponents/ScalingGesture_fast.gif)
+![Two Hand Scaling Demo](./images/UIComponents/ScalingGesture.gif)
 
 ### Content
 
