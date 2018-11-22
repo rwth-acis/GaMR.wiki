@@ -31,7 +31,7 @@ You can sclale objects by pulling on the small spheres in the corners of the bou
 
 Alternatively, you can use two hands to scale the object.
 Target it anywhere within the box's bounds and perform the shown gesture.
-The gesture consits of the usual tap which is performed with both hands at once.
+The gesture consists of the usual tap which is performed with both hands at once.
 Increase the distance between your hands to scale the object up and decrease it to shrink the object.
 
 ## Context Menu
