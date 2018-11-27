@@ -23,11 +23,16 @@ All changes and features which are special to one platform alone like the input 
 | desktop\_support | development of a desktop version which can be operated using a mouse | Windows |
 | ar\_core  | mobile version using ARCore      | Android/iOS |
 
-> **Important**
-Platform specific branches like htc\_vive or desktop\_support contain adaptions of the main program.
-Merging operations should only be performed from the develop branch onto the platform specific branch but not into the other direction.
+> **Important:**
+>
+> Platform specific branches like *htc\_vive* or *desktop\_support* contain adaptions of the main program.
+> Merging operations should only be performed from the develop branch onto the platform specific branch but not into the other direction since this will overwrite HoloLens configurations with platform-specific changes.
+
+## Defines
 
 In the code it is possible to distinguish between different platforms using defines but the approach using git branches was chosen because there are also changes to the scenes on each platform.
+However, for extra safety, e.g. in case of accidental merging into the wrong direction, the defines have also been used when implementing platform-specifc code.
+Further information about the define directives for each platform can be found in [Unity's manual](https://docs.unity3d.com/Manual/PlatformDependentCompilation.html)
 
 ## See also
 
