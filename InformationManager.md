@@ -9,10 +9,10 @@ Some values like the port numbers `portBackend` and `portGamification` are const
 The following values can be changed by other scripts and are also exposed to the user in the settings menu.
 
 - **BackendServer**: The IP address of the model backend server; This value should be entered without the "http" in the beginning.
-- **FullBackendAddress** *(readonly)*: Returns the full address of the model backend. It adds the "http" prefix and combines the `BackendServer` and `portBackend` values.
+- **FullBackendAddress** *(read-only)*: Returns the full address of the model backend. It adds the "http" prefix and combines the `BackendServer` and `portBackend` values.
 - **GamificationServer**: The IP address of the gamification framework's backend. This value should be entered without the "http" in the beginning.
-- **FullGamificationAddress** *(readonly)*: Returns the full address of the gamification framework's backend. It addes the "http" prefix and combines the `GamificationServer` and `portGamification` values.
-- **SharingServer**: The full IP-addess of the sharing server. If this value is changed, the framework automatically tries to establish a connection to the sharing server.
+- **FullGamificationAddress** *(read-only)*: Returns the full address of the gamification framework's backend. It adds the "http" prefix and combines the `GamificationServer` and `portGamification` values.
+- **SharingServer**: The full IP-address of the sharing server. If this value is changed, the framework automatically tries to establish a connection to the sharing server.
 - **SharingEnabled**: If this is set to `true`, the functionality of the shared experience is activated and the framework will connect to the sharing server. Otherwise, the sharing components are deactivated and the framework will not register itself in a shared session.
 - **CollisionEnabled**: If this is set to `true`, the `SpatialMappingManger` is activated. This manager creates a mesh from the continuous 3D scan of the environment. Thus, all windows and 3D models will react to the environments obstacles. If the framework is operated in small rooms it is recommended to disable this setting.
 - **PlayerType**: This value can be set to *ALL*, *AUTHOR*, *STUDENT*. Based on this setting, the framework displays different modes to the user.
