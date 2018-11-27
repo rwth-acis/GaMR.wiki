@@ -4,7 +4,7 @@ The `InformationManager` stores the central values which need to be accessed by 
 
 ## Accessible Values
 
-Some values like the port numbers `portBackend` and `portGamification` are fixed programmatically.
+Some values like the port numbers `portBackend` and `portGamification` are constant in the code since they are determined by the framework's [system architecture](https://github.com/rwth-acis/GaMR/wiki/SystemArchitecture).
 
 The following values can be changed by other scripts and are also exposed to the user in the settings menu.
 
