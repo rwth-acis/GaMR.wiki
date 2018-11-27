@@ -32,7 +32,7 @@ One platform-specific patch was applied to this version.
 | Mobile | m |
 
 > If you see the abbreviation *err*, an error in the version recognition happened.
-> Please report its occurence.
+> Please report its occurrence.
 
 ## Versioning for the Backend
 

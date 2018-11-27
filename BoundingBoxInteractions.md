@@ -1,6 +1,6 @@
 # Interaction with the Bounding Box
 
-This page shows some clips of the bounding box's functionality.
+This page shows the various features how users can interact with the bounding box.
 
 ## Movement
 
@@ -23,7 +23,7 @@ To do this, pull on the small cubes with the arrows which are positioned in the 
 
 ![One Handed Scaling Demo](./images/UIComponents/ScaleBoundingBox.gif)
 
-You can sclale objects by pulling on the small spheres in the corners of the bounding box.
+You can scale objects by pulling on the small spheres in the corners of the bounding box.
 
 ### Two Handed Scaling
 
@@ -45,4 +45,4 @@ To close the menu again without selecting an option, tap the red close-button on
 
 ## See also
 
-[Bounding Box](https://github.com/rwth-acis/GaMR/wiki/BoundingBox): More technical documentation of the bounding box's functionality
+[Bounding Box](https://github.com/rwth-acis/GaMR/wiki/BoundingBox): Documentation of the bounding box's structure and functionality.
