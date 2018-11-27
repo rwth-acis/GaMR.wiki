@@ -36,15 +36,15 @@ This functionality is implemented in the `FocusableContentButton` class.
 ## Button Design Guidelines
 
 > The design guidelines are only relevant if the button is designed from scratch while using the button classes.
-> However this is not recommended as there is a template available which can be used as a starting point.
+> However, this is not recommended as there is a template available which can be used as a starting point.
 
 `FocusableButton` and all classes which inherit from this expect certain objects and naming conventions in order to manipulate the button in the correct way:
 
-- Make sure that the button component, e.g. `FocusableButton` is placed on the game object which encapulates all button components, i.e. on the main button object and not on any children.
+- Make sure that the button component, e.g. `FocusableButton` is placed on the game object which encapsulates all button components, i.e. on the main button object and not on any children.
 If you are using the `Button Configuration` component, this will automatically take care of this.
 
 The following child game objects of the button are used to realize functionalities.
-`FocusableButton` or any of its inheritants try to find them by their name.
+`FocusableButton` or any of its child classes try to find them by their name.
 The names of the game objects should match the names denoted here (including capitalization).
 
 - **Icon**: This game object should contain a *Sprite Renderer* component in order to show the button's icon.
@@ -55,5 +55,5 @@ The names of the game objects should match the names denoted here (including cap
 - **LED**: This component is only used by the `FocusableCheckButton`.
     If its property `ButtonChecked` is altered, the script changes the emissive value of the game object's material.
     Thus, the game object should possess an assigned material.
-- **Content**: Similarly to *Caption*, this game object requires a *Text Mesh* component.
+- **Content**: Similarly, to *Caption*, this game object requires a *Text Mesh* component.
     It is only used by the `FocusableContentButton` to display the string which is stored in the `Content` property.

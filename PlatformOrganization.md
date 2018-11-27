@@ -31,7 +31,7 @@ All changes and features which are special to one platform alone like the input 
 ## Defines
 
 In the code it is possible to distinguish between different platforms using defines but the approach using git branches was chosen because there are also changes to the scenes on each platform.
-However, for extra safety, e.g. in case of accidental merging into the wrong direction, the defines have also been used when implementing platform-specifc code.
+However, for extra safety, e.g. in case of accidental merging into the wrong direction, the defines have also been used when implementing platform-specific code.
 Further information about the define directives for each platform can be found in [Unity's manual](https://docs.unity3d.com/Manual/PlatformDependentCompilation.html)
 
 ## See also

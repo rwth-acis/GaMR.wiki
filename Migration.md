@@ -15,7 +15,7 @@ Since this reaction behavior is platform-dependent, it needs to be defined indiv
 
 > Make sure that the platform-specific application can react on the
 > URL-scheme `gamr://`.
-> For instance on the Universal Windows Platform this has to be defined as a protocol in the manifest file.
+> For instance, on the Universal Windows Platform this has to be defined as a protocol in the manifest file.
 
 Moreover, the final application also needs to contain platform specific code which can query whether the application was launched due to the URL-scheme.
 It also needs to be able to query for the URL in order to store the *access token* which is included in the redirect URL of the Learning Layers authorization.
@@ -31,7 +31,7 @@ It the using statement `using UnityEngine` is added to the generated file, the g
 Every platform has different input techniques, e.g. the tap gesture on the HoloLens and the tracked 6DoF motion controllers of the HTC Vive.
 Therefore, the input schema needs to be adapted for each platform individually.
 The goal is to re-use as much code as possible and - if possible - to build an additional adapter layer on top of the original framework's functionality.
-The framework's main target platform is the HoloLens and so all interaction is layed out in the way that is defined by the interaction interfaces of the MixedRealityToolkit:
+The framework's main target platform is the HoloLens and so all interaction is laid out in the way that is defined by the interaction interfaces of the MixedRealityToolkit:
 To make an object interactable, a script can implement one of the following interfaces (among others):
 
 - `IFocusable`: Can be used to implement focus behavior.
